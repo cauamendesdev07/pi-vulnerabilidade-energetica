@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pi6"
+version = "1.0.0"
+description = "PI 6 — Vulnerabilidade a interrupções de energia em São Paulo durante eventos climáticos extremos"
+readme = "README.md"
+requires-python = ">=3.10"
+# Versões mínimas testadas; o Google Colab já traz a maior parte destes pacotes.
+dependencies = [
+    "polars>=1.0",
+    "pyarrow>=14",
+    "duckdb>=1.1",
+    "pandas>=2.0",
+    "geopandas>=0.14",
+    "pyogrio>=0.7",
+    "shapely>=2.0",
+    "matplotlib>=3.7",
+    "requests>=2.28",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.4"]
+r2 = ["boto3>=1.28"]   # só para os scripts arquivados de src/pi6/storage
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["F", "E402", "I"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["pi6"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

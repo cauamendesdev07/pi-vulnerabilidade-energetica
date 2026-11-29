@@ -1,0 +1,32 @@
+# Dados nunca vão para o Git (ficam no Drive e na máquina)
+data/*
+!data/README.md
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.gpkg
+*.gdb.zip
+*.zip
+
+# Credenciais e configuração local
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Notebooks e editores
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

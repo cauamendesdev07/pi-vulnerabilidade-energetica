@@ -1,0 +1,3 @@
+# Instala o pacote pi6 e as dependências do pyproject.toml.
+# Para desenvolvimento (testes e lint): pip install -e ".[dev]"
+-e .
