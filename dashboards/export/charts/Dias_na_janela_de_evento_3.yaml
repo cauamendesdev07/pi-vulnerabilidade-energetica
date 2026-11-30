@@ -1,0 +1,20 @@
+slice_name: Dias na janela de evento
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 2__table
+  viz_type: big_number_total
+  adhoc_filters: []
+  metric: dias_janela
+  subtitle: dia do evento + dia seguinte
+  header_font_size: 0.4
+  subtitle_font_size: 0.125
+  y_axis_format: ',d'
+  time_range: No filter
+query_context: null
+cache_timeout: null
+uuid: 639c98a0-d5ca-4d57-b72a-7426170d88b7
+version: 1.0.0
+dataset_uuid: 47d62445-0f28-4ac0-8bdd-63d286f4cac5

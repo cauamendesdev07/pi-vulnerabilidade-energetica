@@ -1,0 +1,652 @@
+dashboard_title: "PI 6 \u2014 Vulnerabilidade a interrup\xE7\xF5es de energia"
+description: null
+css: null
+slug: pi6
+certified_by: null
+certification_details: null
+published: true
+uuid: bac6f186-80ee-4aa3-8c42-013f650c4598
+position:
+  CHART-TAB-dia-1-0:
+    children: []
+    id: CHART-TAB-dia-1-0
+    meta:
+      chartId: 2
+      height: 22
+      sliceName: Dias de evento
+      uuid: 9a7ef87a-046e-49ae-b1b2-2d0af5e37c38
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    - ROW-TAB-dia-1
+    type: CHART
+  CHART-TAB-dia-1-1:
+    children: []
+    id: CHART-TAB-dia-1-1
+    meta:
+      chartId: 3
+      height: 22
+      sliceName: Dias na janela de evento
+      uuid: 639c98a0-d5ca-4d57-b72a-7426170d88b7
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    - ROW-TAB-dia-1
+    type: CHART
+  CHART-TAB-dia-1-2:
+    children: []
+    id: CHART-TAB-dia-1-2
+    meta:
+      chartId: 5
+      height: 22
+      sliceName: Parte dos dias
+      uuid: 8ebce139-002d-4130-9e57-6cf1a035c5ab
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    - ROW-TAB-dia-1
+    type: CHART
+  CHART-TAB-dia-1-3:
+    children: []
+    id: CHART-TAB-dia-1-3
+    meta:
+      chartId: 4
+      height: 22
+      sliceName: Parte das horas sem energia
+      uuid: 6f7ddfff-5c73-4a62-8366-532ea10b196f
+      width: 3
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    - ROW-TAB-dia-1
+    type: CHART
+  CHART-TAB-dia-2-0:
+    children: []
+    id: CHART-TAB-dia-2-0
+    meta:
+      chartId: 10
+      height: 56
+      sliceName: "Horas de consumidor sem energia por dia (CHI, milh\xF5es)"
+      uuid: ca3315a3-d9d9-492b-84ad-d71144399e7a
+      width: 12
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    - ROW-TAB-dia-2
+    type: CHART
+  CHART-TAB-dia-3-0:
+    children: []
+    id: CHART-TAB-dia-3-0
+    meta:
+      chartId: 11
+      height: 48
+      sliceName: "CHI por ano: janela de evento \xD7 dias normais (milh\xF5es)"
+      uuid: d4d873e4-059e-4f2f-ba76-47b86e9e8359
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    - ROW-TAB-dia-3
+    type: CHART
+  CHART-TAB-dia-3-1:
+    children: []
+    id: CHART-TAB-dia-3-1
+    meta:
+      chartId: 12
+      height: 48
+      sliceName: Dias de evento por ano
+      uuid: 211b1890-4b5f-4440-99a0-12af6e538579
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    - ROW-TAB-dia-3
+    type: CHART
+  CHART-TAB-dia-4-0:
+    children: []
+    id: CHART-TAB-dia-4-0
+    meta:
+      chartId: 13
+      height: 72
+      sliceName: Os 15 dias com mais horas sem energia
+      uuid: 43f4ed7f-e14d-485c-83fe-f7575379d544
+      width: 12
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    - ROW-TAB-dia-4
+    type: CHART
+  CHART-TAB-dist-0-0:
+    children: []
+    id: CHART-TAB-dist-0-0
+    meta:
+      chartId: 14
+      height: 50
+      sliceName: Horas sem energia por consumidor, por ano
+      uuid: b01ce014-d3b7-49fc-83cc-c2af11420afb
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dist
+    - ROW-TAB-dist-0
+    type: CHART
+  CHART-TAB-dist-0-1:
+    children: []
+    id: CHART-TAB-dist-0-1
+    meta:
+      chartId: 15
+      height: 50
+      sliceName: "Horas em evento por consumidor: regi\xE3o \xD7 ano"
+      uuid: a41687b6-23ca-450a-aa24-87ac51334af3
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dist
+    - ROW-TAB-dist-0
+    type: CHART
+  CHART-TAB-dist-1-0:
+    children: []
+    id: CHART-TAB-dist-1-0
+    meta:
+      chartId: 16
+      height: 42
+      sliceName: "Tempo m\xE9dio de preparo em evento, por ano (min)"
+      uuid: 25efe7a9-9483-4d05-a83f-d53aca0be1ea
+      width: 12
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dist
+    - ROW-TAB-dist-1
+    type: CHART
+  CHART-TAB-dist-2-0:
+    children: []
+    id: CHART-TAB-dist-2-0
+    meta:
+      chartId: 17
+      height: 78
+      sliceName: Indicadores por distrito
+      uuid: ee27c5dc-8f91-44a2-87ad-f33e669b6eb2
+      width: 12
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dist
+    - ROW-TAB-dist-2
+    type: CHART
+  CHART-TAB-idx-1-0:
+    children: []
+    id: CHART-TAB-idx-1-0
+    meta:
+      chartId: 6
+      height: 82
+      sliceName: "\xCDndice de vulnerabilidade por distrito"
+      uuid: ba9d8077-ed4c-4a29-964c-48019f78ab28
+      width: 5
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-idx
+    - ROW-TAB-idx-1
+    type: CHART
+  CHART-TAB-idx-1-1:
+    children: []
+    id: CHART-TAB-idx-1-1
+    meta:
+      chartId: 7
+      height: 82
+      sliceName: Ranking dos distritos e seus componentes
+      uuid: 125a2781-1067-4dae-8b5f-a4e62a70168b
+      width: 7
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-idx
+    - ROW-TAB-idx-1
+    type: CHART
+  CHART-TAB-idx-2-0:
+    children: []
+    id: CHART-TAB-idx-2-0
+    meta:
+      chartId: 8
+      height: 42
+      sliceName: "\xCDndice m\xE9dio por regi\xE3o"
+      uuid: b3e75383-0c41-4621-bd43-acd21247ad0e
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-idx
+    - ROW-TAB-idx-2
+    type: CHART
+  CHART-TAB-idx-2-1:
+    children: []
+    id: CHART-TAB-idx-2-1
+    meta:
+      chartId: 9
+      height: 42
+      sliceName: "Distritos na classe 5, por regi\xE3o"
+      uuid: c1f24a74-5d11-4dbf-8e79-8356f60954de
+      width: 6
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-idx
+    - ROW-TAB-idx-2
+    type: CHART
+  DASHBOARD_VERSION_KEY: v2
+  GRID_ID:
+    children: []
+    id: GRID_ID
+    parents:
+    - ROOT_ID
+    type: GRID
+  HEADER_ID:
+    id: HEADER_ID
+    meta:
+      text: "PI 6 \u2014 Vulnerabilidade a interrup\xE7\xF5es de energia em S\xE3\
+        o Paulo"
+    type: HEADER
+  MARKDOWN-TAB-dia-0-0:
+    children: []
+    id: MARKDOWN-TAB-dia-0-0
+    meta:
+      code: "Um dia \xE9 **de evento** quando a rajada ou a chuva da cidade, ou as\
+        \ quedas de \xE1rvore, ficam no 1% mais alto do per\xEDodo (crit\xE9rio D).\
+        \ A **janela** \xE9 o dia do evento mais o dia seguinte. CHI = consumidores\
+        \ \xD7 horas sem energia."
+      height: 12
+      width: 12
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    - ROW-TAB-dia-0
+    type: MARKDOWN
+  MARKDOWN-TAB-idx-0-0:
+    children: []
+    id: MARKDOWN-TAB-idx-0-0
+    meta:
+      code: "**Quais distritos s\xE3o mais vulner\xE1veis a faltas de energia em eventos\
+        \ clim\xE1ticos extremos?** O \xEDndice vai de 0 a 1 e \xE9 a m\xE9dia de\
+        \ quatro componentes em posi\xE7\xE3o percentil: impacto, resposta, exposi\xE7\
+        \xE3o e social (25% cada), 2018\u20132025. Os resultados descrevem associa\xE7\
+        \xF5es, n\xE3o causa."
+      height: 12
+      width: 12
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-idx
+    - ROW-TAB-idx-0
+    type: MARKDOWN
+  ROOT_ID:
+    children:
+    - TABS-1
+    id: ROOT_ID
+    type: ROOT
+  ROW-TAB-dia-0:
+    children:
+    - MARKDOWN-TAB-dia-0-0
+    id: ROW-TAB-dia-0
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    type: ROW
+  ROW-TAB-dia-1:
+    children:
+    - CHART-TAB-dia-1-0
+    - CHART-TAB-dia-1-1
+    - CHART-TAB-dia-1-2
+    - CHART-TAB-dia-1-3
+    id: ROW-TAB-dia-1
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    type: ROW
+  ROW-TAB-dia-2:
+    children:
+    - CHART-TAB-dia-2-0
+    id: ROW-TAB-dia-2
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    type: ROW
+  ROW-TAB-dia-3:
+    children:
+    - CHART-TAB-dia-3-0
+    - CHART-TAB-dia-3-1
+    id: ROW-TAB-dia-3
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    type: ROW
+  ROW-TAB-dia-4:
+    children:
+    - CHART-TAB-dia-4-0
+    id: ROW-TAB-dia-4
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dia
+    type: ROW
+  ROW-TAB-dist-0:
+    children:
+    - CHART-TAB-dist-0-0
+    - CHART-TAB-dist-0-1
+    id: ROW-TAB-dist-0
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dist
+    type: ROW
+  ROW-TAB-dist-1:
+    children:
+    - CHART-TAB-dist-1-0
+    id: ROW-TAB-dist-1
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dist
+    type: ROW
+  ROW-TAB-dist-2:
+    children:
+    - CHART-TAB-dist-2-0
+    id: ROW-TAB-dist-2
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-dist
+    type: ROW
+  ROW-TAB-idx-0:
+    children:
+    - MARKDOWN-TAB-idx-0-0
+    id: ROW-TAB-idx-0
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-idx
+    type: ROW
+  ROW-TAB-idx-1:
+    children:
+    - CHART-TAB-idx-1-0
+    - CHART-TAB-idx-1-1
+    id: ROW-TAB-idx-1
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-idx
+    type: ROW
+  ROW-TAB-idx-2:
+    children:
+    - CHART-TAB-idx-2-0
+    - CHART-TAB-idx-2-1
+    id: ROW-TAB-idx-2
+    meta:
+      background: BACKGROUND_TRANSPARENT
+    parents:
+    - ROOT_ID
+    - TABS-1
+    - TAB-idx
+    type: ROW
+  TAB-dia:
+    children:
+    - ROW-TAB-dia-0
+    - ROW-TAB-dia-1
+    - ROW-TAB-dia-2
+    - ROW-TAB-dia-3
+    - ROW-TAB-dia-4
+    id: TAB-dia
+    meta:
+      text: Dias de evento
+    parents:
+    - ROOT_ID
+    - TABS-1
+    type: TAB
+  TAB-dist:
+    children:
+    - ROW-TAB-dist-0
+    - ROW-TAB-dist-1
+    - ROW-TAB-dist-2
+    id: TAB-dist
+    meta:
+      text: Distrito e ano
+    parents:
+    - ROOT_ID
+    - TABS-1
+    type: TAB
+  TAB-idx:
+    children:
+    - ROW-TAB-idx-0
+    - ROW-TAB-idx-1
+    - ROW-TAB-idx-2
+    id: TAB-idx
+    meta:
+      text: "\xCDndice"
+    parents:
+    - ROOT_ID
+    - TABS-1
+    type: TAB
+  TABS-1:
+    children:
+    - TAB-idx
+    - TAB-dia
+    - TAB-dist
+    id: TABS-1
+    meta: {}
+    parents:
+    - ROOT_ID
+    type: TABS
+metadata:
+  native_filter_configuration:
+  - id: "NATIVE_FILTER-regi\xE3o"
+    name: "Regi\xE3o"
+    filterType: filter_select
+    type: NATIVE_FILTER
+    targets:
+    - column:
+        name: nm_regiao_05
+      datasetUuid: 193a4758-f4ee-4fd3-867c-d43c68a40abd
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds: []
+    scope:
+      rootPath:
+      - TAB-idx
+      - TAB-dist
+      excluded: []
+    controlValues:
+      enableEmptyFilter: false
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+      defaultToFirstItem: false
+    description: ''
+    chartsInScope: []
+    tabsInScope:
+    - TAB-idx
+    - TAB-dist
+  - id: NATIVE_FILTER-subprefeitura
+    name: Subprefeitura
+    filterType: filter_select
+    type: NATIVE_FILTER
+    targets:
+    - column:
+        name: nm_subprefeitura
+      datasetUuid: 193a4758-f4ee-4fd3-867c-d43c68a40abd
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds:
+    - "NATIVE_FILTER-regi\xE3o"
+    scope:
+      rootPath:
+      - TAB-idx
+      - TAB-dist
+      excluded: []
+    controlValues:
+      enableEmptyFilter: false
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+      defaultToFirstItem: false
+    description: ''
+    chartsInScope: []
+    tabsInScope:
+    - TAB-idx
+    - TAB-dist
+  - id: NATIVE_FILTER-distrito
+    name: Distrito
+    filterType: filter_select
+    type: NATIVE_FILTER
+    targets:
+    - column:
+        name: nm_distrito
+      datasetUuid: 193a4758-f4ee-4fd3-867c-d43c68a40abd
+    defaultDataMask:
+      extraFormData: {}
+      filterState: {}
+      ownState: {}
+    cascadeParentIds:
+    - "NATIVE_FILTER-regi\xE3o"
+    - NATIVE_FILTER-subprefeitura
+    scope:
+      rootPath:
+      - TAB-idx
+      - TAB-dist
+      excluded: []
+    controlValues:
+      enableEmptyFilter: false
+      multiSelect: true
+      searchAllOptions: false
+      inverseSelection: false
+      defaultToFirstItem: false
+    description: ''
+    chartsInScope: []
+    tabsInScope:
+    - TAB-idx
+    - TAB-dist
+  label_colors:
+    indice_medio: '#2a78d6'
+    "\xCDndice": '#2a78d6'
+    posicao_min: '#2a78d6'
+    "Posi\xE7\xE3o": '#2a78d6'
+    distritos: '#2a78d6'
+    Distritos: '#2a78d6'
+    dias_evento: '#eb6834'
+    Dias de evento: '#eb6834'
+    dias_janela: '#2a78d6'
+    Dias na janela: '#2a78d6'
+    parte_chi: '#2a78d6'
+    Parte do CHI na janela: '#2a78d6'
+    parte_dias: '#2a78d6'
+    Parte dos dias: '#2a78d6'
+    chi_mi: '#2a78d6'
+    "CHI (milh\xF5es)": '#2a78d6'
+    quedas: '#2a78d6'
+    "Quedas de \xE1rvore": '#2a78d6'
+    horas_cons: '#2a78d6'
+    Horas sem energia por consumidor: '#2a78d6'
+    horas_evento_cons: '#eb6834'
+    Em evento: '#eb6834'
+    horas_normal_cons: '#2a78d6'
+    Em dia normal: '#2a78d6'
+    horas_dist: '#2a78d6'
+    Horas/ano sem energia: '#2a78d6'
+    horas_evento_dist: '#2a78d6'
+    Horas/ano em evento: '#2a78d6'
+    preparo_evento: '#eb6834'
+    "Preparo m\xE9dio em evento (min)": '#eb6834'
+    preparo: '#2a78d6'
+    "Preparo m\xE9dio (min)": '#2a78d6'
+    alag: '#2a78d6'
+    Alagamentos: '#2a78d6'
+    Janela de evento: '#eb6834'
+    Dia normal: '#2a78d6'
+  shared_label_colors: []
+  map_label_colors:
+    indice_medio: '#2a78d6'
+    "\xCDndice": '#2a78d6'
+    posicao_min: '#2a78d6'
+    "Posi\xE7\xE3o": '#2a78d6'
+    distritos: '#2a78d6'
+    Distritos: '#2a78d6'
+    dias_evento: '#eb6834'
+    Dias de evento: '#eb6834'
+    dias_janela: '#2a78d6'
+    Dias na janela: '#2a78d6'
+    parte_chi: '#2a78d6'
+    Parte do CHI na janela: '#2a78d6'
+    parte_dias: '#2a78d6'
+    Parte dos dias: '#2a78d6'
+    chi_mi: '#2a78d6'
+    "CHI (milh\xF5es)": '#2a78d6'
+    quedas: '#2a78d6'
+    "Quedas de \xE1rvore": '#2a78d6'
+    horas_cons: '#2a78d6'
+    Horas sem energia por consumidor: '#2a78d6'
+    horas_evento_cons: '#eb6834'
+    Em evento: '#eb6834'
+    horas_normal_cons: '#2a78d6'
+    Em dia normal: '#2a78d6'
+    horas_dist: '#2a78d6'
+    Horas/ano sem energia: '#2a78d6'
+    horas_evento_dist: '#2a78d6'
+    Horas/ano em evento: '#2a78d6'
+    preparo_evento: '#eb6834'
+    "Preparo m\xE9dio em evento (min)": '#eb6834'
+    preparo: '#2a78d6'
+    "Preparo m\xE9dio (min)": '#2a78d6'
+    alag: '#2a78d6'
+    Alagamentos: '#2a78d6'
+    Janela de evento: '#eb6834'
+    Dia normal: '#2a78d6'
+  color_scheme: pi6_cat
+  cross_filters_enabled: true
+  refresh_frequency: 0
+  expanded_slices: {}
+  timed_refresh_immune_slices: []
+  default_filters: '{}'
+  color_scheme_domain: []
+theme_uuid: null
+version: 1.0.0

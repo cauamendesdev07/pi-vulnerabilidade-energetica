@@ -1,0 +1,37 @@
+slice_name: "\xCDndice m\xE9dio por regi\xE3o"
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 1__table
+  viz_type: echarts_timeseries_bar
+  adhoc_filters: []
+  x_axis: nm_regiao_05
+  metrics:
+  - indice_medio
+  groupby: []
+  row_limit: 1000
+  rich_tooltip: true
+  show_legend: false
+  truncateXAxis: false
+  y_axis_bounds:
+  - 0
+  - 0.8
+  color_scheme: pi6_cat
+  time_range: No filter
+  orientation: horizontal
+  show_value: true
+  y_axis_format: ',.2f'
+  x_axis_sort: indice_medio
+  x_axis_sort_asc: true
+  label_colors:
+    indice_medio: '#2a78d6'
+    "\xCDndice": '#2a78d6'
+    Janela de evento: '#eb6834'
+    Dia normal: '#2a78d6'
+query_context: null
+cache_timeout: null
+uuid: b3e75383-0c41-4621-bd43-acd21247ad0e
+version: 1.0.0
+dataset_uuid: 193a4758-f4ee-4fd3-867c-d43c68a40abd

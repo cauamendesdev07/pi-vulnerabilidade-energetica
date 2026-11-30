@@ -1,0 +1,20 @@
+slice_name: Parte das horas sem energia
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 2__table
+  viz_type: big_number_total
+  adhoc_filters: []
+  metric: parte_chi
+  subtitle: do CHI cai na janela de evento
+  header_font_size: 0.4
+  subtitle_font_size: 0.125
+  y_axis_format: .1%
+  time_range: No filter
+query_context: null
+cache_timeout: null
+uuid: 6f7ddfff-5c73-4a62-8366-532ea10b196f
+version: 1.0.0
+dataset_uuid: 47d62445-0f28-4ac0-8bdd-63d286f4cac5

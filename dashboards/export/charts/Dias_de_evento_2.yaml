@@ -1,0 +1,20 @@
+slice_name: Dias de evento
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 2__table
+  viz_type: big_number_total
+  adhoc_filters: []
+  metric: dias_evento
+  subtitle: "crit\xE9rio D, 2018\u20132025"
+  header_font_size: 0.4
+  subtitle_font_size: 0.125
+  y_axis_format: ',d'
+  time_range: No filter
+query_context: null
+cache_timeout: null
+uuid: 9a7ef87a-046e-49ae-b1b2-2d0af5e37c38
+version: 1.0.0
+dataset_uuid: 47d62445-0f28-4ac0-8bdd-63d286f4cac5

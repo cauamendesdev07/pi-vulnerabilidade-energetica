@@ -1,0 +1,40 @@
+slice_name: Horas sem energia por consumidor, por ano
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 3__table
+  viz_type: echarts_timeseries_bar
+  adhoc_filters: []
+  x_axis: data_ano
+  metrics:
+  - horas_normal_cons
+  - horas_evento_cons
+  groupby: []
+  row_limit: 1000
+  rich_tooltip: true
+  show_legend: true
+  truncateXAxis: false
+  y_axis_bounds:
+  - 0
+  - null
+  color_scheme: pi6_cat
+  time_range: No filter
+  time_grain_sqla: P1Y
+  stack: Stack
+  legendOrientation: top
+  x_axis_time_format: '%Y'
+  y_axis_format: ',.0f'
+  label_colors:
+    horas_normal_cons: '#2a78d6'
+    Em dia normal: '#2a78d6'
+    horas_evento_cons: '#eb6834'
+    Em evento: '#eb6834'
+    Janela de evento: '#eb6834'
+    Dia normal: '#2a78d6'
+query_context: null
+cache_timeout: null
+uuid: b01ce014-d3b7-49fc-83cc-c2af11420afb
+version: 1.0.0
+dataset_uuid: 6c890f08-8f9b-4cdd-a792-fd12aff17874

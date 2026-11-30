@@ -1,0 +1,36 @@
+slice_name: Dias de evento por ano
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 2__table
+  viz_type: echarts_timeseries_bar
+  adhoc_filters: []
+  x_axis: data
+  metrics:
+  - dias_evento
+  groupby: []
+  row_limit: 1000
+  rich_tooltip: true
+  show_legend: false
+  truncateXAxis: false
+  y_axis_bounds:
+  - 0
+  - null
+  color_scheme: pi6_cat
+  time_range: No filter
+  time_grain_sqla: P1Y
+  show_value: true
+  x_axis_time_format: '%Y'
+  y_axis_format: ',d'
+  label_colors:
+    dias_evento: '#eb6834'
+    Dias de evento: '#eb6834'
+    Janela de evento: '#eb6834'
+    Dia normal: '#2a78d6'
+query_context: null
+cache_timeout: null
+uuid: 211b1890-4b5f-4440-99a0-12af6e538579
+version: 1.0.0
+dataset_uuid: 47d62445-0f28-4ac0-8bdd-63d286f4cac5

@@ -1,0 +1,20 @@
+slice_name: Parte dos dias
+description: null
+certified_by: null
+certification_details: null
+viz_type: big_number_total
+params:
+  datasource: 2__table
+  viz_type: big_number_total
+  adhoc_filters: []
+  metric: parte_dias
+  subtitle: "dos dias est\xE3o na janela de evento"
+  header_font_size: 0.4
+  subtitle_font_size: 0.125
+  y_axis_format: .1%
+  time_range: No filter
+query_context: null
+cache_timeout: null
+uuid: 8ebce139-002d-4130-9e57-6cf1a035c5ab
+version: 1.0.0
+dataset_uuid: 47d62445-0f28-4ac0-8bdd-63d286f4cac5

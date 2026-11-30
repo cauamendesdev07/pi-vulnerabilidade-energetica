@@ -1,0 +1,17 @@
+database_name: PI6 DuckDB
+sqlalchemy_uri: duckdb:////dados/pi6.duckdb
+cache_timeout: null
+expose_in_sqllab: true
+allow_run_async: false
+allow_ctas: false
+allow_cvas: false
+allow_dml: false
+allow_file_upload: false
+extra:
+  engine_params:
+    connect_args:
+      read_only: true
+  allows_virtual_table_explore: true
+impersonate_user: false
+uuid: d3df1560-0058-4a69-a0c7-450ddcf6c821
+version: 1.0.0
