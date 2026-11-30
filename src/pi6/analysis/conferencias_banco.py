@@ -178,5 +178,5 @@ def main():
 
 
 if __name__ == "__main__":
-    with relatorio(CONTROLE / "conferencias_banco_relatorio.txt"):
+    with relatorio(CONTROLE / "conferencias_banco_relatorio.txt", exigir_raiz=False):
         main()
