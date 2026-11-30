@@ -1,0 +1,29 @@
+slice_name: "Horas em evento por consumidor: regi\xE3o \xD7 ano"
+description: null
+certified_by: null
+certification_details: null
+viz_type: heatmap_v2
+params:
+  datasource: 3__table
+  viz_type: heatmap_v2
+  adhoc_filters: []
+  x_axis: ano
+  groupby: nm_regiao_05
+  metric: horas_evento_cons
+  linear_color_scheme: pi6_azul
+  normalize_across: heatmap
+  show_values: true
+  show_legend: false
+  show_percentage: false
+  y_axis_format: ',.1f'
+  sort_x_axis: alpha_asc
+  sort_y_axis: alpha_asc
+  row_limit: 1000
+  xscale_interval: 1
+  yscale_interval: 1
+  time_range: No filter
+query_context: null
+cache_timeout: null
+uuid: a41687b6-23ca-450a-aa24-87ac51334af3
+version: 1.0.0
+dataset_uuid: 6c890f08-8f9b-4cdd-a792-fd12aff17874

@@ -1,0 +1,36 @@
+slice_name: "Tempo m\xE9dio de preparo em evento, por ano (min)"
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 3__table
+  viz_type: echarts_timeseries_bar
+  adhoc_filters: []
+  x_axis: data_ano
+  metrics:
+  - preparo_evento
+  groupby: []
+  row_limit: 1000
+  rich_tooltip: true
+  show_legend: false
+  truncateXAxis: false
+  y_axis_bounds:
+  - 0
+  - null
+  color_scheme: pi6_cat
+  time_range: No filter
+  time_grain_sqla: P1Y
+  show_value: true
+  x_axis_time_format: '%Y'
+  y_axis_format: ',.0f'
+  label_colors:
+    preparo_evento: '#eb6834'
+    "Preparo m\xE9dio em evento (min)": '#eb6834'
+    Janela de evento: '#eb6834'
+    Dia normal: '#2a78d6'
+query_context: null
+cache_timeout: null
+uuid: 25efe7a9-9483-4d05-a83f-d53aca0be1ea
+version: 1.0.0
+dataset_uuid: 6c890f08-8f9b-4cdd-a792-fd12aff17874

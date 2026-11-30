@@ -1,0 +1,49 @@
+slice_name: Ranking dos distritos e seus componentes
+description: "0 = menos vulner\xE1vel, 1 = mais vulner\xE1vel, em posi\xE7\xE3o percentil\
+  \ entre os 96 distritos."
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 1__table
+  viz_type: table
+  adhoc_filters: []
+  query_mode: raw
+  all_columns:
+  - posicao
+  - nm_distrito
+  - nm_regiao_05
+  - classe
+  - indice
+  - p_impacto
+  - p_resposta
+  - p_exposicao
+  - p_social
+  order_by_cols:
+  - '["posicao", true]'
+  row_limit: 100
+  server_pagination: false
+  page_length: 20
+  include_search: true
+  show_cell_bars: false
+  column_config:
+    indice:
+      d3NumberFormat: ',.2f'
+    p_impacto:
+      d3NumberFormat: ',.2f'
+    p_resposta:
+      d3NumberFormat: ',.2f'
+    p_exposicao:
+      d3NumberFormat: ',.2f'
+    p_social:
+      d3NumberFormat: ',.2f'
+    posicao:
+      d3NumberFormat: ',d'
+    classe:
+      d3NumberFormat: ',d'
+  time_range: No filter
+query_context: null
+cache_timeout: null
+uuid: 125a2781-1067-4dae-8b5f-a4e62a70168b
+version: 1.0.0
+dataset_uuid: 193a4758-f4ee-4fd3-867c-d43c68a40abd

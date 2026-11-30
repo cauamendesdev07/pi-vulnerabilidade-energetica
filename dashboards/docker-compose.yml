@@ -1,0 +1,38 @@
+# Superset do PI 6. Uso: ver dashboards/README.md
+name: pi6-superset
+
+x-superset: &superset
+  build: .
+  image: pi6-superset:6.0.0
+  # As views do pi6.duckdb leem os parquets por caminho relativo. Rodar a partir de /dados
+  # faz esses caminhos funcionarem sem SET file_search_path em cada conexão.
+  working_dir: /dados
+  env_file: .env
+  environment:
+    SUPERSET_SECRET_KEY: ${SUPERSET_SECRET_KEY:?defina SUPERSET_SECRET_KEY em dashboards/.env}
+  volumes:
+    - ${PI6_PROCESSADO:?defina PI6_PROCESSADO em dashboards/.env}:/dados:ro
+    - ./superset_config.py:/app/pythonpath/superset_config.py:ro
+    - ./iniciar.sh:/app/iniciar.sh:ro
+    - ./export:/app/export:ro
+    - superset_home:/app/superset_home
+
+services:
+  init:
+    <<: *superset
+    entrypoint: ["bash", "/app/iniciar.sh"]
+    restart: "no"
+    healthcheck:
+      disable: true
+
+  superset:
+    <<: *superset
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:${SUPERSET_PORTA:-8088}:8088"   # só nesta máquina
+    restart: unless-stopped
+
+volumes:
+  superset_home:

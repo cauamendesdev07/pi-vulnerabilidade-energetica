@@ -73,5 +73,5 @@ def main():
 
 
 if __name__ == "__main__":
-    with relatorio(CONTROLE / "analises_distrito_relatorio.txt"):
+    with relatorio(CONTROLE / "analises_distrito_relatorio.txt", exigir_raiz=False):
         main()

@@ -1,0 +1,38 @@
+slice_name: Os 15 dias com mais horas sem energia
+description: null
+certified_by: null
+certification_details: null
+viz_type: table
+params:
+  datasource: 2__table
+  viz_type: table
+  adhoc_filters:
+  - expressionType: SQL
+    clause: WHERE
+    sqlExpression: posicao_chi <= 15
+  query_mode: raw
+  all_columns:
+  - data
+  - tipo_dia
+  - chi
+  - rajada_max_ms
+  - chuva_total_mm
+  - quedas_arvore
+  order_by_cols:
+  - '["chi", false]'
+  row_limit: 100
+  show_cell_bars: false
+  table_timestamp_format: '%d/%m/%Y'
+  column_config:
+    chi:
+      d3NumberFormat: ',.0f'
+    rajada_max_ms:
+      d3NumberFormat: ',.1f'
+    chuva_total_mm:
+      d3NumberFormat: ',.1f'
+  time_range: No filter
+query_context: null
+cache_timeout: null
+uuid: 43f4ed7f-e14d-485c-83fe-f7575379d544
+version: 1.0.0
+dataset_uuid: 47d62445-0f28-4ac0-8bdd-63d286f4cac5

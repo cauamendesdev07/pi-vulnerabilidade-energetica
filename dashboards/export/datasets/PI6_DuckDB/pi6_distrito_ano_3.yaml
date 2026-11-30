@@ -1,0 +1,345 @@
+table_name: pi6_distrito_ano
+main_dttm_col: data_ano
+description: Indicadores por distrito e ano.
+default_endpoint: null
+offset: 0
+cache_timeout: null
+catalog: null
+schema: main
+sql: "SELECT a.*, make_date(a.ano, 1, 1) AS data_ano,\n       a.chi - a.chi_evento\
+  \ AS chi_normal,\n       d.nm_regiao_05, s.nm_subprefeitura\nFROM v_distrito_ano\
+  \ a\nJOIN distritos d USING (cd_distrito)\nLEFT JOIN distrito_social s USING (cd_distrito)"
+params: null
+template_params: null
+filter_select_enabled: true
+fetch_values_predicate: null
+extra: null
+normalize_columns: false
+always_filter_main_dttm: false
+folders: null
+uuid: 6c890f08-8f9b-4cdd-a792-fd12aff17874
+metrics:
+- metric_name: preparo_evento
+  verbose_name: "Preparo m\xE9dio em evento (min)"
+  metric_type: null
+  expression: SUM(preparo_soma_evento) / NULLIF(SUM(ocorrencias_evento), 0)
+  description: null
+  d3format: ',.0f'
+  currency: null
+  extra: null
+  warning_text: null
+- metric_name: horas_cons
+  verbose_name: Horas sem energia por consumidor
+  metric_type: null
+  expression: SUM(chi) / SUM(n_consumidores)
+  description: null
+  d3format: ',.1f'
+  currency: null
+  extra: null
+  warning_text: null
+- metric_name: preparo
+  verbose_name: "Preparo m\xE9dio (min)"
+  metric_type: null
+  expression: SUM(preparo_soma) / NULLIF(SUM(ocorrencias), 0)
+  description: null
+  d3format: ',.0f'
+  currency: null
+  extra: null
+  warning_text: null
+- metric_name: horas_normal_cons
+  verbose_name: Em dia normal
+  metric_type: null
+  expression: SUM(chi_normal) / SUM(n_consumidores)
+  description: null
+  d3format: ',.1f'
+  currency: null
+  extra: null
+  warning_text: null
+- metric_name: horas_evento_cons
+  verbose_name: Em evento
+  metric_type: null
+  expression: SUM(chi_evento) / SUM(n_consumidores)
+  description: null
+  d3format: ',.1f'
+  currency: null
+  extra: null
+  warning_text: null
+- metric_name: horas_evento_dist
+  verbose_name: Horas/ano em evento
+  metric_type: null
+  expression: AVG(horas_evento_por_consumidor)
+  description: null
+  d3format: ',.1f'
+  currency: null
+  extra: null
+  warning_text: null
+- metric_name: horas_dist
+  verbose_name: Horas/ano sem energia
+  metric_type: null
+  expression: AVG(horas_por_consumidor)
+  description: null
+  d3format: ',.1f'
+  currency: null
+  extra: null
+  warning_text: null
+- metric_name: quedas
+  verbose_name: "Quedas de \xE1rvore"
+  metric_type: null
+  expression: SUM(quedas_arvore)
+  description: null
+  d3format: ',d'
+  currency: null
+  extra: null
+  warning_text: null
+- metric_name: alag
+  verbose_name: Alagamentos
+  metric_type: null
+  expression: SUM(alagamentos)
+  description: null
+  d3format: ',d'
+  currency: null
+  extra: null
+  warning_text: null
+columns:
+- column_name: quedas_arvore
+  verbose_name: "Quedas de \xE1rvore"
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: nm_regiao_05
+  verbose_name: "Regi\xE3o"
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: ano
+  verbose_name: Ano
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: chi
+  verbose_name: CHI
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: n_consumidores
+  verbose_name: Consumidores
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: nm_distrito
+  verbose_name: Distrito
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: nm_subprefeitura
+  verbose_name: Subprefeitura
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: data_ano
+  verbose_name: null
+  is_dttm: true
+  is_active: true
+  type: DATE
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: horas_evento_por_consumidor
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: preparo_soma_evento
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: horas_por_consumidor
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: preparo_soma
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: versao_bdgd
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: ocorrencias_evento
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: chi_expurgado
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: chi_normal
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: chi_evento
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: alagamentos
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: ocorrencias
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: NUMBER
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+- column_name: cd_distrito
+  verbose_name: null
+  is_dttm: false
+  is_active: true
+  type: STRING
+  advanced_data_type: null
+  groupby: true
+  filterable: true
+  expression: ''
+  description: null
+  python_date_format: null
+  extra: null
+version: 1.0.0
+database_uuid: d3df1560-0058-4a69-a0c7-450ddcf6c821

@@ -1,0 +1,2 @@
+# Scripts que rodam dentro do container precisam de LF também no Windows.
+*.sh text eol=lf

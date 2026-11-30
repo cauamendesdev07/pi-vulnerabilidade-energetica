@@ -1,0 +1,70 @@
+slice_name: "\xCDndice de vulnerabilidade por distrito"
+description: null
+certified_by: null
+certification_details: null
+viz_type: deck_polygon
+params:
+  datasource: 1__table
+  viz_type: deck_polygon
+  adhoc_filters: []
+  line_column: poligono
+  line_type: json
+  reverse_long_lat: false
+  filter_nulls: true
+  row_limit: 200
+  metric: indice_medio
+  point_radius_fixed:
+    type: fix
+    value: 0
+  js_columns:
+  - nm_distrito
+  color_scheme_type: linear_palette
+  linear_color_scheme: pi6_azul
+  num_buckets: '5'
+  break_points:
+  - '0'
+  - '0.2'
+  - '0.4'
+  - '0.6'
+  - '0.8'
+  - '1'
+  table_filter: false
+  toggle_polygons: true
+  fill_color_picker:
+    r: 42
+    g: 120
+    b: 214
+    a: 1
+  stroke_color_picker:
+    r: 255
+    g: 255
+    b: 255
+    a: 1
+  filled: true
+  stroked: true
+  extruded: false
+  multiplier: 1
+  line_width: 1
+  line_width_unit: pixels
+  opacity: 85
+  mapbox_style: tile://https://tile.openstreetmap.org/{z}/{x}/{y}.png
+  viewport:
+    longitude: -46.64
+    latitude: -23.68
+    zoom: 9.1
+    bearing: 0
+    pitch: 0
+  autozoom: false
+  legend_position: br
+  legend_format: ',.2f'
+  tooltip_contents:
+  - nm_distrito
+  - item_type: metric
+    metric_name: indice_medio
+    verbose_name: "\xCDndice"
+  time_range: No filter
+query_context: null
+cache_timeout: null
+uuid: ba9d8077-ed4c-4a29-964c-48019f78ab28
+version: 1.0.0
+dataset_uuid: 193a4758-f4ee-4fd3-867c-d43c68a40abd

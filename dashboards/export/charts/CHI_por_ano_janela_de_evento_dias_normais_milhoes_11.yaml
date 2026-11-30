@@ -1,0 +1,39 @@
+slice_name: "CHI por ano: janela de evento \xD7 dias normais (milh\xF5es)"
+description: null
+certified_by: null
+certification_details: null
+viz_type: echarts_timeseries_bar
+params:
+  datasource: 2__table
+  viz_type: echarts_timeseries_bar
+  adhoc_filters: []
+  x_axis: data
+  metrics:
+  - chi_mi
+  groupby:
+  - tipo_dia
+  row_limit: 1000
+  rich_tooltip: true
+  show_legend: true
+  truncateXAxis: false
+  y_axis_bounds:
+  - 0
+  - null
+  color_scheme: pi6_cat
+  time_range: No filter
+  stack: Stack
+  legendOrientation: top
+  time_grain_sqla: P1Y
+  show_value: false
+  x_axis_time_format: '%Y'
+  y_axis_format: ',.0f'
+  label_colors:
+    chi_mi: '#2a78d6'
+    "CHI (milh\xF5es)": '#2a78d6'
+    Janela de evento: '#eb6834'
+    Dia normal: '#2a78d6'
+query_context: null
+cache_timeout: null
+uuid: d4d873e4-059e-4f2f-ba76-47b86e9e8359
+version: 1.0.0
+dataset_uuid: 47d62445-0f28-4ac0-8bdd-63d286f4cac5
