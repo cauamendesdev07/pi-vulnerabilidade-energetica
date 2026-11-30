@@ -73,5 +73,5 @@ A posição percentil evita que um distrito extremo (Marsilac, rural e com pouco
 - A Defesa Civil depende de chamado e não tem hora: o cruzamento é diário e áreas que chamam menos podem parecer menos afetadas.
 - Só 2 estações do INMET na capital.
 - A Ouvidoria só tem município: entra como série da cidade, não por distrito.
-- Impacto e resposta se sobrepõem (restauração lenta já aumenta as horas). Sem o componente de resposta, o ranking tem Spearman 0,959 com o principal.
+- Impacto e resposta se sobrepõem (restauração lenta já aumenta as horas). Sem o componente de resposta, o ranking tem Spearman 0,960 com o principal.
 - 2026 está fora do MVP (ano parcial e com esquema novo da ANEEL).

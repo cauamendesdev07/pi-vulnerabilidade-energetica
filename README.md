@@ -39,7 +39,7 @@ Fontes públicas ─▶ Google Drive PI6/ (originais, nunca alterados)
 │   └── storage/            scripts do R2 (arquivados, fora do fluxo desde a decisão 16)
 ├── sql/                    views do DuckDB: limpeza, rateio, dia de evento, distrito, índice
 ├── notebooks/              01 coleta e diagnóstico · 02 ETL · 03 banco e análises
-├── dashboards/             Superset (próxima etapa)
+├── dashboards/             Superset em Docker e export dos dashboards
 ├── docs/                   metodologia, decisões, resultados
 ├── tests/                  testes (pytest)
 └── data/                   vazio no Git; README explica onde estão os dados
@@ -48,9 +48,8 @@ Fontes públicas ─▶ Google Drive PI6/ (originais, nunca alterados)
 ## Como rodar (Google Colab)
 
 1. Abra um notebook de `notebooks/` no Colab: **Arquivo → Abrir notebook → GitHub**, cole o endereço deste repositório.
-2. Na célula de preparação, troque `SEU_USUARIO` pelo usuário do GitHub dono do repositório.
-3. Rode a preparação: ela monta o Drive, baixa o código e instala o pacote `pi6`.
-4. Rode as etapas na ordem. Cada uma grava o relatório em `PI6_processado/_controle/`.
+2. Rode a preparação: ela monta o Drive, baixa o código e instala o pacote `pi6`.
+3. Rode as etapas na ordem. Cada uma grava o relatório em `PI6_processado/_controle/`.
 
 | Notebook | Quando rodar |
 | --- | --- |
@@ -67,6 +66,16 @@ python -m pi6.analysis.indice_vulnerabilidade
 ```
 
 Os caminhos padrão são os do Colab (`/content/drive/MyDrive/PI6` e `/content/drive/MyDrive/PI6_processado`). Para outro lugar, defina `PI6_RAIZ` e `PI6_PROCESSADO` (veja `.env.example`).
+
+## Dashboards
+
+```bash
+cd dashboards
+cp .env.example .env    # preencha a pasta dos dados, a chave e a senha
+docker compose up -d --build
+```
+
+Detalhes em [dashboards/README.md](dashboards/README.md).
 
 ## Desenvolvimento
 

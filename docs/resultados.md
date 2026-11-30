@@ -37,7 +37,7 @@ A tabela completa, com os 4 componentes por distrito, está em `PI6_processado/_
 ## Robustez do índice
 
 - Pesos 25% cada × 40/20/20/20: Spearman 0,989; nenhum distrito muda mais de uma classe.
-- Sem o componente de resposta: Spearman 0,959; 14 dos 15 primeiros em comum.
+- Sem o componente de resposta: Spearman 0,960; 14 dos 15 primeiros em comum.
 - Ranking por distrito estável entre os critérios de evento B–E (Spearman 0,91–0,93 com o A).
 
 ## Validação
