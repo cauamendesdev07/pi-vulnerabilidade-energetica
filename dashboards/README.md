@@ -4,8 +4,8 @@ Superset 6.0.0 em Docker, com DuckDB 1.3.2 (a versão que monta o `pi6.duckdb` n
 
 ## Como rodar
 
-1. Baixe a pasta `PI6_processado/` do Drive (cerca de 130 MB).
-2. Nesta pasta, copie `.env.example` para `.env` e preencha a pasta dos dados, a chave e a senha do administrador.
+1. Baixe e descompacte o `PI6_processado.zip` dos Releases em `data/` (cerca de 130 MB; passo a passo em [Como rodar](../README.md#como-rodar)). Também serve a pasta do Drive.
+2. Nesta pasta, copie `.env.example` para `.env` e preencha a chave e a senha do administrador. A pasta dos dados já vem como `../data/PI6_processado`; troque se descompactou em outro lugar.
 3. Suba:
 
    ```bash

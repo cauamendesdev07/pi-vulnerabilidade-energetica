@@ -14,7 +14,9 @@ PI6/
 └── Reclamação e Percepção/     Ouvidoria ANEEL
 ```
 
-## Tratados — Google Drive, `PI6_processado/` (e cópia na máquina para o Superset)
+## Tratados — Google Drive, `PI6_processado/` (e zip nos Releases do GitHub)
+
+Para rodar na máquina, descompacte o `PI6_processado.zip` dos [Releases](https://github.com/cauamendesdev07/pi-vulnerabilidade-energetica/releases) aqui, em `data/PI6_processado/` (fica fora do Git). Passo a passo em [Como rodar](../README.md#como-rodar).
 
 Gerados pelos ETLs (notebook 02) e pelo banco (notebook 03).
 

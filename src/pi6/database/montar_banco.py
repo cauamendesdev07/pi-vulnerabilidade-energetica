@@ -38,6 +38,9 @@ pl.Config.set_fmt_str_lengths(50)
 
 PASTA_SQL = Path(__file__).resolve().parents[3] / "sql"
 BANCO_ANTERIOR = SAIDA / "pi6_anterior.duckdb"
+# Formato do arquivo legível desde o DuckDB 1.0, qualquer que seja a versão que monta. Sem isso, um banco
+# montado com DuckDB 2.x (o que o pip instala hoje fora do Colab) não abre no Superset, que usa o 1.3.2.
+COMPATIBILIDADE = "v1.0.0"
 MANIFESTO = CONTROLE / "manifesto_processados.csv"
 GEOJSON = "Infraestrutura-Cidade/GEOSAMPA/distritos_geojson.parquet"
 
@@ -159,7 +162,7 @@ def main():
     local.unlink(missing_ok=True)
     gerar_geojson_distritos()
     man = gravar_manifesto()
-    con = duckdb.connect(str(local))
+    con = duckdb.connect(str(local), config={"storage_compatibility_version": COMPATIBILIDADE})
     criar_views_base(con, man)
     criar_views_sql(con)
     con.execute("CHECKPOINT")
@@ -179,7 +182,7 @@ def main():
         print(f"\nVersão anterior guardada em {BANCO_ANTERIOR.name}")
     tmp.replace(BANCO)
     print(f"Banco gravado: {BANCO} ({BANCO.stat().st_size / 1e6:.1f} MB)")
-    print(f"Versão do DuckDB usada: {duckdb.__version__} (usar a mesma ou mais nova no Superset)")
+    print(f"Versão do DuckDB usada: {duckdb.__version__} (arquivo no formato {COMPATIBILIDADE}: abre no DuckDB 1.0 ou mais novo)")
     print("Para consultar em outro lugar: abrir o pi6.duckdb e rodar  SET file_search_path = '<pasta PI6_processado>'")
 
 
